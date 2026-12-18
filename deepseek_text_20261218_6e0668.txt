@@ -1,0 +1,14 @@
+auth.users
+    │
+    ▼
+public.users (1) ──────< (N) public.vehicles
+    │                              │
+    │                              ├──< (N) public.invoices
+    │                              │
+    │                              └──< (N) public.alerts
+    │                                          │
+    │                                          ▼
+    └──────────────────────────< (N) public.notifications
+                                              │
+                                              ▼
+                                  public.notification_logs
